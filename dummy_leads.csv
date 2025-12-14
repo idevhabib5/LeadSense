@@ -1,0 +1,51 @@
+name,email,phone,company,source,budget,interest_level,status
+Frank,frank0@example.com,+1-555-6983,Globex,Cold Outreach,9590,Medium,Contacted
+Grace,grace1@example.com,+1-555-1788,Acme Inc,Ads,5672,Medium,New
+Bob,bob2@example.com,+1-555-4208,Acme Inc,Cold Outreach,2462,Low,Converted
+Alice,alice3@example.com,+1-555-1139,Stark Industries,Website,19280,Low,Converted
+Eva,eva4@example.com,+1-555-4849,Initech,Website,11585,Medium,Converted
+Frank,frank5@example.com,+1-555-2196,Stark Industries,Website,12637,High,Contacted
+Bob,bob6@example.com,+1-555-8167,Globex,Website,12832,High,Converted
+Bob,bob7@example.com,+1-555-8145,Umbrella,Ads,17045,Medium,New
+Bob,bob8@example.com,+1-555-3431,Acme Inc,Ads,8882,Low,Contacted
+Charlie,charlie9@example.com,+1-555-3735,Globex,Ads,9013,High,Converted
+David,david10@example.com,+1-555-8407,Initech,Referral,14105,High,Contacted
+Bob,bob11@example.com,+1-555-2140,Soylent,Referral,8160,Low,Lost
+Helen,helen12@example.com,+1-555-1648,Soylent,Ads,7243,High,Converted
+Grace,grace13@example.com,+1-555-1706,Umbrella,Ads,1945,High,New
+Alice,alice14@example.com,+1-555-2362,Soylent,Cold Outreach,2630,Medium,Lost
+Frank,frank15@example.com,+1-555-6715,Stark Industries,Ads,4862,Low,New
+Grace,grace16@example.com,+1-555-6391,Globex,Ads,7518,Low,Converted
+Grace,grace17@example.com,+1-555-6470,Acme Inc,Ads,4238,High,Lost
+Eva,eva18@example.com,+1-555-7978,Umbrella,Referral,18456,High,Converted
+Bob,bob19@example.com,+1-555-7324,Initech,Cold Outreach,14480,Medium,Contacted
+Helen,helen20@example.com,+1-555-9728,Soylent,Cold Outreach,7870,High,Converted
+Charlie,charlie21@example.com,+1-555-3078,Soylent,Ads,4934,High,Lost
+David,david22@example.com,+1-555-6156,Soylent,Cold Outreach,15955,High,Converted
+Helen,helen23@example.com,+1-555-3561,Soylent,Website,12313,High,Lost
+Grace,grace24@example.com,+1-555-9880,Initech,Website,16655,Medium,Lost
+Alice,alice25@example.com,+1-555-3996,Umbrella,Ads,10955,High,Lost
+Eva,eva26@example.com,+1-555-2180,Umbrella,Cold Outreach,3251,Low,Lost
+David,david27@example.com,+1-555-9930,Stark Industries,Referral,18730,Medium,Lost
+Charlie,charlie28@example.com,+1-555-6067,Soylent,Ads,3970,Medium,Converted
+Grace,grace29@example.com,+1-555-2801,Globex,Referral,2158,High,Converted
+Frank,frank30@example.com,+1-555-6926,Stark Industries,Cold Outreach,3715,Medium,Converted
+Frank,frank31@example.com,+1-555-5474,Soylent,Ads,9283,Medium,Lost
+Grace,grace32@example.com,+1-555-5527,Globex,Referral,13766,Medium,Lost
+Charlie,charlie33@example.com,+1-555-2263,Umbrella,Ads,1275,Low,Lost
+Grace,grace34@example.com,+1-555-2643,Stark Industries,Cold Outreach,5344,Low,New
+Helen,helen35@example.com,+1-555-7248,Stark Industries,Website,1540,High,Contacted
+Charlie,charlie36@example.com,+1-555-9169,Stark Industries,Website,12827,High,Lost
+Helen,helen37@example.com,+1-555-7110,Acme Inc,Referral,19350,Medium,Contacted
+David,david38@example.com,+1-555-8951,Acme Inc,Referral,14375,Low,Converted
+Bob,bob39@example.com,+1-555-5943,Stark Industries,Cold Outreach,13395,High,Lost
+David,david40@example.com,+1-555-9369,Globex,Website,19217,High,New
+Grace,grace41@example.com,+1-555-2869,Acme Inc,Website,15292,High,Converted
+Bob,bob42@example.com,+1-555-5533,Soylent,Website,3404,High,Contacted
+Eva,eva43@example.com,+1-555-7275,Initech,Referral,8042,Low,Lost
+Helen,helen44@example.com,+1-555-8044,Stark Industries,Cold Outreach,9133,High,New
+Helen,helen45@example.com,+1-555-6610,Umbrella,Referral,19841,Low,Converted
+Eva,eva46@example.com,+1-555-8096,Globex,Cold Outreach,14223,Low,New
+David,david47@example.com,+1-555-8655,Initech,Website,3224,Low,Lost
+Charlie,charlie48@example.com,+1-555-9434,Stark Industries,Cold Outreach,4204,Medium,Converted
+David,david49@example.com,+1-555-3880,Umbrella,Cold Outreach,10832,Medium,New

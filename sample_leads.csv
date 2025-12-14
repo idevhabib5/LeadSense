@@ -1,0 +1,12 @@
+name,email,phone,company,source,budget,interest_level,status
+John Doe,john.doe@example.com,555-0101,Acme Corporation,Website,15000,High,New
+Jane Smith,jane.smith@example.com,555-0102,Tech Solutions Inc,Referral,8500,Medium,New
+Bob Johnson,bob.johnson@example.com,555-0103,Global Industries,Ads,4500,Low,New
+Alice Williams,alice.williams@example.com,555-0104,Startup Co,Website,12000,High,Contacted
+Charlie Brown,charlie.brown@example.com,555-0105,Digital Agency,Referral,9500,Medium,New
+Diana Prince,diana.prince@example.com,555-0106,Enterprise Ltd,Cold Outreach,3000,Low,New
+Frank Miller,frank.miller@example.com,555-0107,Innovation Hub,Website,20000,High,New
+Grace Lee,grace.lee@example.com,555-0108,Creative Studio,Ads,6000,Medium,New
+
+
+
