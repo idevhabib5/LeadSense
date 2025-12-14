@@ -10,6 +10,8 @@ A beginner-friendly, production-ready web application for managing customer lead
 - ✅ **Lead Categorization**: Automatically categorizes leads as Hot, Warm, or Cold
 - ✅ **Status Tracking**: Track lead status (New, Contacted, Converted, Lost)
 - ✅ **Email Sending**: Send customized emails to leads via SMTP
+- ✅ **Bulk Email**: Send personalized emails to all leads at once
+- ✅ **User Authentication**: Login/signup system with user-specific data
 - ✅ **Filtering**: Filter leads by category and status
 - ✅ **Clean UI**: Simple, intuitive interface
 
@@ -27,6 +29,7 @@ A beginner-friendly, production-ready web application for managing customer lead
 - **Vite** - Build tool
 - **Axios** - HTTP client
 - **React Router** - Navigation
+- **LocalStorage** - User-specific data storage
 
 ## Project Structure
 
@@ -51,11 +54,13 @@ LeadSense/
 │   ├── src/
 │   │   ├── api/
 │   │   │   └── leads.js      # API client
-│   │   ├── components/
 │   │   ├── pages/
+│   │   │   ├── Login.jsx      # Login/Signup page
+│   │   │   ├── Home.jsx      # Home dashboard
 │   │   │   ├── Dashboard.jsx
 │   │   │   ├── AddLead.jsx
 │   │   │   ├── UploadCSV.jsx
+│   │   │   ├── BulkEmail.jsx # Bulk email feature
 │   │   │   └── LeadDetail.jsx
 │   │   ├── App.jsx
 │   │   ├── main.jsx
@@ -72,7 +77,7 @@ LeadSense/
 
 - Python 3.11 or higher
 - Node.js 18 or higher
-- PostgreSQL database
+- PostgreSQL database (optional - currently using localStorage)
 - SMTP credentials (optional, only for email sending)
 
 ### Backend Setup
@@ -98,7 +103,7 @@ LeadSense/
    pip install -r requirements.txt
    ```
 
-4. **Set up PostgreSQL database:**
+4. **Set up PostgreSQL database (optional):**
    ```sql
    CREATE DATABASE leadsense;
    ```
@@ -149,14 +154,15 @@ LeadSense uses a simple, rule-based scoring system:
 ### Scoring Rules
 
 **Interest Level:**
-- High → +30 points
-- Medium → +20 points
+- High → +40 points
+- Medium → +25 points
 - Low → +10 points
 
 **Budget:**
-- > $10,000 → +30 points
-- $5,000 - $10,000 → +20 points
-- < $5,000 → +10 points
+- ≥ $10,000 → +40 points
+- $5,000 - $9,999 → +30 points
+- $1,000 - $4,999 → +20 points
+- < $1,000 → +10 points
 
 **Source:**
 - Referral → +20 points
@@ -177,6 +183,7 @@ LeadSense uses a simple, rule-based scoring system:
 - `GET /leads/{id}` - Get a single lead
 - `PUT /leads/{id}` - Update a lead
 - `DELETE /leads/{id}` - Delete a lead
+- `DELETE /leads` - Delete all leads
 - `POST /leads/upload-csv` - Upload leads from CSV
 - `POST /leads/{id}/email` - Send email to a lead
 
@@ -213,30 +220,35 @@ FROM_EMAIL=your-email@gmail.com
 
 ## Usage
 
-1. **Add a Lead:**
+1. **Sign Up / Login:**
+   - Create an account or login
+   - Each user has their own private leads
+
+2. **Add a Lead:**
    - Click "Add Lead" in the navigation
    - Fill in the form
    - Score and category are automatically calculated
 
-2. **Upload CSV:**
+3. **Upload CSV:**
    - Click "Upload CSV" in the navigation
    - Select a CSV file with the correct format
    - Leads will be imported automatically
 
-3. **View Leads:**
+4. **Send Bulk Email:**
+   - Click "📧 Bulk Email" in the navigation
+   - Compose email with placeholders: `{firstName}`, `{lastName}`, `{name}`, `{email}`, `{company}`
+   - Select recipients
+   - Click "Send"
+
+5. **View Leads:**
    - Dashboard shows all leads
    - Use filters to view specific categories or statuses
    - Click "View" to see lead details
 
-4. **Update Lead:**
+6. **Update Lead:**
    - View lead details
    - Change status using the dropdown
    - Update other fields (score recalculates automatically)
-
-5. **Send Email:**
-   - View lead details
-   - Fill in subject and message
-   - Click "Send Email"
 
 ## Development
 
@@ -316,6 +328,3 @@ For issues or questions, please check:
 ---
 
 **Built with ❤️ for small businesses**
-
-
-
